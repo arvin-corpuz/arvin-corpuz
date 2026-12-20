@@ -14,8 +14,8 @@ production infrastructure on AWS, GCP, Azure and bare metal.
 
 ## Career
 13 years in DevOps, platform and cloud engineering, growing from cloud production support and backend
-development into senior DevOps, architecture and engineering management. Highlights:
-- Currently an Engineering Manager leading cloud, Kubernetes delivery, infosec and compliance for a SaaS platform across AWS and GCP
+development into senior DevOps and architecture roles. Highlights:
+- Currently leading cloud, Kubernetes delivery, infosec and compliance for a SaaS platform across AWS and GCP
 - Led Asia-timezone operations for a European SaaS company: incidents, on-call, CI/CD, monitoring and autoscaling
 - Re-architected platforms for high availability and led cloud migrations (AWS → Azure)
 - Built backend and infrastructure for big-data analytics and network security products
