@@ -13,13 +13,12 @@ production infrastructure on AWS, GCP, Azure and bare metal.
 - Information security and compliance; AI governance and AI-assisted engineering/operations
 
 ## Career
-| Years | Role | Focus |
-|---|---|---|
-| 2022 – now | Engineering Manager (2025–) · DevOps Architect & Information Security Officer | Cloud, Kubernetes delivery, infosec and compliance for a SaaS platform across AWS and GCP |
-| 2018 – 2022 | Senior DevOps Engineer | Asia-timezone operations lead: incidents, on-call, CI/CD, monitoring and autoscaling |
-| 2017 – 2018 | DevOps Engineer | Re-architected for high availability; AWS → Azure migration; Kubernetes and Jenkins CI/CD |
-| 2015 – 2017 | DevOps / Backend Engineer | Backend and infrastructure for a big-data analytics and network security product |
-| 2013 – 2015 | Cloud Production Support Engineer | Building and supporting applications on Google Cloud Platform |
+13 years in DevOps, platform and cloud engineering, growing from cloud production support and backend
+development into senior DevOps, architecture and engineering management. Highlights:
+- Currently an Engineering Manager leading cloud, Kubernetes delivery, infosec and compliance for a SaaS platform across AWS and GCP
+- Led Asia-timezone operations for a European SaaS company: incidents, on-call, CI/CD, monitoring and autoscaling
+- Re-architected platforms for high availability and led cloud migrations (AWS → Azure)
+- Built backend and infrastructure for big-data analytics and network security products
 
 ## Toolbox
 `AWS` `GCP` `Azure` `Hetzner` `Kubernetes` `Docker` `Terraform` `Ansible` `ArgoCD` `Helm`
