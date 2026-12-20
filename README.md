@@ -26,10 +26,9 @@ production infrastructure on AWS, GCP, Azure and bare metal.
 `Gateway API` `Envoy` `GitHub Actions` `Jenkins` `Prometheus` `Grafana` `Loki` `Vault`
 `PostgreSQL` `Redis` `Python` `Go` `Bash`
 
-## Certifications & education
+## Certifications
 - Google Cloud Platform Qualified Developer
 - AWS Certified Solutions Architect – Associate (2017–2020)
-- BS Computer Science, major in Network Engineering, De La Salle University (Dean's Lister, DOST-SEI scholar)
 
 ## Get in touch
 📧 arvin.s.corpuz@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/arvin-corpuz)
